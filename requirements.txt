@@ -1,0 +1,7 @@
+python-telegram-bot
+sqlalchemy
+telethon
+httpx
+python-dotenv
+psutil
+python-whois
